@@ -1,0 +1,9 @@
+{
+  "package": "pipecat-aircaps",
+  "version": "0.1.1",
+  "sdist_url": "https://files.pythonhosted.org/packages/52/aa/fdfa1ef3adef2a5ff4a951ed96e02ee1a9c3b887dc2a0138f220a816eb1e/pipecat_aircaps-0.1.1.tar.gz",
+  "sdist_sha256": "97ee2ee64ee907dba1bfe3f4fc7140eb4f397b8a980fd3dae72a3796c629e105",
+  "source": "https://github.com/aircaps/pipecat-aircaps",
+  "note": "The runtime installs the locked public SDK package unchanged. The vendored review copy has display-name-only edits; API identifiers and processing are retained. The benchmark startup-silence wrapper is published separately in benchmarks/pipecat_stt/src/stt_benchmark/aircaps.py.",
+  "runtime_module_sha256": "234d7974ff5cb2986e0f06ef61442b1d4219091a0d09c7a56149107f070f5675"
+}

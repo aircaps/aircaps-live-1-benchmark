@@ -1,0 +1,1 @@
+Per-sample official eval manifests, scenarios, result messages and bot logs are retained under logs/eval_runs. Client filesystem paths and credentials are sanitized. Regenerate executable scenarios with the published CLI; historical sanitized manifests are review artifacts.

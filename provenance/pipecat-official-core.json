@@ -1,0 +1,34 @@
+{
+  "upstream_commit": "78f180beb3d542f7d345e433b7960016f5dfc328",
+  "core_files_unchanged": {
+    "src/stt_benchmark/storage/database.py": "d54c91ce197f8ad235f5d46eb74f776e1487f35b1e5165067e271e2853f557c1",
+    "src/stt_benchmark/storage/__init__.py": "c4770b21fdf6e87f9ad8b9e6158a9d905a8a14ce2f5c0aee878c24ba6bf2faf7",
+    "src/stt_benchmark/evals/bot.py": "2836137ae23ed7d74f4c2f20d3340f6dd94e07d9f0fe87016bea07b4ae9fe4b9",
+    "src/stt_benchmark/evals/runner.py": "d8bf8aad8ba36822d770722f85323bc32bc03eee195b0f520ab08568ad619c49",
+    "src/stt_benchmark/evals/manifest.py": "7fa292ef84d64035636858368c77e1dc65672f840cf4bcc5b4ecac7249810dd4",
+    "src/stt_benchmark/evals/results.py": "e2c19c7383ad4cd1801a700e774cb03fd1d96ded8121f02b90bc85bbf7b2b910",
+    "src/stt_benchmark/evals/__init__.py": "21e7e50997ae11db5af781495c1caca3f7af46f245eb33c8623e7573453dc3cc",
+    "src/stt_benchmark/evals/collector.py": "81d525c8ee26e5368de48a9f1c445849889a33e2b0342ce9c9a20a8f7a91e50a",
+    "src/stt_benchmark/observers/transcription_collector.py": "054ee71c89f85a22ad70391ba4a8825163e7102ddc33de49b04ad6046d75196d",
+    "src/stt_benchmark/observers/metrics_collector.py": "e03770fac5c63f84b0c50bea5903df9f2a170d661af55f39b2c32233bfebb80a",
+    "src/stt_benchmark/observers/__init__.py": "f8fad150601acd9abb7dca7099e587ceae4000898fa20522a88009d65948a237",
+    "src/stt_benchmark/analysis/statistics.py": "eb80b4f00f6bbec05a61efda71179efa4e6767d79dd42d65b947fd584deb99b0",
+    "src/stt_benchmark/analysis/__init__.py": "07341bb33fd92c7c40ac71921b22d3bdcf985ba6d288b7e8b8f77b1489dd1c18",
+    "src/stt_benchmark/evaluation/__init__.py": "e52e82800bf0646f8590c9f053803cd5d93cf3f93cf3cf73501282e0e8f929ed"
+  },
+  "registration_scope": "AirCaps registration plus the published comparator scope; omitted unused registrations do not alter the eval, VAD, collector, judge or percentile code.",
+  "review_copy_wording": [
+    {
+      "path": "src/stt_benchmark/evaluation/semantic_wer.py",
+      "upstream_sha256": "dd9d4e90cff337dc1f11bea3ac57616b09fea3d183a0594de52d99aee5a4a6b6",
+      "sha256": "74675e133076673ce561eec73670f724690ffa4858d2d143c88d595d493ed43e",
+      "scope": "Comment or CLI warning wording only; scoring and runtime behavior unchanged."
+    },
+    {
+      "path": "src/stt_benchmark/cli/wer.py",
+      "upstream_sha256": "a07eeeda48363e8961365ef66963f03f489335da7e2fbe3cb4126bfeb0def7a0",
+      "sha256": "fac0af42ce30473c75e12fe3e2fa897d5569f1c7d31deb66a6a3148eb8f2579f",
+      "scope": "Comment or CLI warning wording only; scoring and runtime behavior unchanged."
+    }
+  ]
+}

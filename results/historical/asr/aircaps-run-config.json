@@ -1,0 +1,9 @@
+{
+  "track": "historical/asr",
+  "model": "aircaps-live-1",
+  "provider": "aircaps",
+  "concurrency": 7,
+  "native": false,
+  "aircaps_parameters": null,
+  "tail_s": 0
+}

@@ -1,0 +1,22 @@
+{
+  "livekit": {
+    "inputs": 2288,
+    "configuration": "200/.65/3000/.65",
+    "mode": "omitted",
+    "native_median_ms": 276.06852700009733,
+    "false_cutoffs": 294,
+    "hold_spans": 2305,
+    "detected_endings": 1713,
+    "true_endings": 1744
+  },
+  "smart_turn": {
+    "inputs": 5367,
+    "configuration": "80/.65/1800/.30",
+    "mode": "omitted",
+    "response_budgets_ms": [
+      600,
+      1000
+    ]
+  },
+  "source": "Fresh December AirCaps public-API replays at the disclosed fixed configurations."
+}

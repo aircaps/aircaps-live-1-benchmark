@@ -1,0 +1,14 @@
+{
+  "track": "turns/smart_turn",
+  "model": "aircaps-live-1",
+  "provider": "aircaps",
+  "concurrency": 8,
+  "native": true,
+  "aircaps_parameters": {
+    "min_turn_silence_ms": 80,
+    "end_of_turn_threshold": 0.65,
+    "max_turn_silence_ms": 1800,
+    "vad_threshold": 0.3
+  },
+  "tail_s": 2
+}

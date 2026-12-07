@@ -1,0 +1,186 @@
+{
+  "aircaps_aircaps-live-1": {
+    "attempted": 9211,
+    "successful": 9211,
+    "failed": 0,
+    "scored": 9205,
+    "reference_words": 154661,
+    "substitutions": 2458,
+    "deletions": 1655,
+    "insertions": 1161,
+    "wer": 0.03410038729867258,
+    "mean_clip_wer": 0.04164173519597892,
+    "ttfs_ms": {
+      "median": 9.135061999586469,
+      "p95": 25.771393500235718,
+      "p99": 41.32740639997792
+    },
+    "ttft_ms": {
+      "median": 1030.1001380003072,
+      "p95": 2051.5511652497935,
+      "p99": 4027.2025268298603
+    },
+    "final_before_endpoint": 0
+  },
+  "assemblyai_universal-3-5-pro": {
+    "attempted": 9211,
+    "successful": 9209,
+    "failed": 2,
+    "scored": 9204,
+    "reference_words": 154632,
+    "substitutions": 2757,
+    "deletions": 2810,
+    "insertions": 1274,
+    "wer": 0.04424051942676807,
+    "mean_clip_wer": 0.0607866927726333,
+    "ttfs_ms": {
+      "median": 89.05373999914445,
+      "p95": 155.1063710001472,
+      "p99": 209.69132928050385
+    },
+    "ttft_ms": {
+      "median": 715.9569499999634,
+      "p95": 1918.1594775997837,
+      "p99": 3718.3111209203344
+    },
+    "final_before_endpoint": 770
+  },
+  "assemblyai_universal-3-6-pro": {
+    "attempted": 9211,
+    "successful": 9208,
+    "failed": 3,
+    "scored": 9204,
+    "reference_words": 154632,
+    "substitutions": 2559,
+    "deletions": 2899,
+    "insertions": 1201,
+    "wer": 0.04306353148119406,
+    "mean_clip_wer": 0.059013347325144745,
+    "ttfs_ms": {
+      "median": 99.40639299838949,
+      "p95": 211.3677822499994,
+      "p99": 318.13969583838116
+    },
+    "ttft_ms": {
+      "median": 717.0754129992929,
+      "p95": 2018.038772599266,
+      "p99": 3818.4815109496412
+    },
+    "final_before_endpoint": 741
+  },
+  "deepgram_flux-general-en": {
+    "attempted": 9211,
+    "successful": 9081,
+    "failed": 130,
+    "scored": 9077,
+    "reference_words": 154373,
+    "substitutions": 6613,
+    "deletions": 3283,
+    "insertions": 1648,
+    "wer": 0.07477991617705168,
+    "mean_clip_wer": 0.09299709563530936,
+    "ttfs_ms": {
+      "median": 98.15796600014437,
+      "p95": 167.740350999793,
+      "p99": 192.84657800003515
+    },
+    "ttft_ms": {
+      "median": 815.4987019997861,
+      "p95": 2211.978148000071,
+      "p99": 3933.4264463999716
+    },
+    "final_before_endpoint": 0
+  },
+  "deepgram_nova-3": {
+    "attempted": 9211,
+    "successful": 9211,
+    "failed": 0,
+    "scored": 9205,
+    "reference_words": 154661,
+    "substitutions": 5027,
+    "deletions": 3040,
+    "insertions": 1646,
+    "wer": 0.06280186989609533,
+    "mean_clip_wer": 0.06963666875992755,
+    "ttfs_ms": {
+      "median": 78.44066400002703,
+      "p95": 127.70304349982098,
+      "p99": 149.55384329985006
+    },
+    "ttft_ms": {
+      "median": 1074.3629540002075,
+      "p95": 2106.420155400042,
+      "p99": 4086.1213106400196
+    },
+    "final_before_endpoint": 0
+  },
+  "elevenlabs_scribe_v2_realtime": {
+    "attempted": 9211,
+    "successful": 9211,
+    "failed": 0,
+    "scored": 9205,
+    "reference_words": 154661,
+    "substitutions": 3595,
+    "deletions": 1531,
+    "insertions": 1798,
+    "wer": 0.044768881618507575,
+    "mean_clip_wer": 0.058724738822698505,
+    "ttfs_ms": {
+      "median": 100.56054999995467,
+      "p95": 146.33649650022562,
+      "p99": 186.40626009994307
+    },
+    "ttft_ms": {
+      "median": 2021.4030689999163,
+      "p95": 2952.3585000000367,
+      "p99": 4122.153456360057
+    },
+    "final_before_endpoint": 0
+  },
+  "elevenlabs_scribe_v3_live": {
+    "attempted": 9211,
+    "successful": 9211,
+    "failed": 0,
+    "scored": 9205,
+    "reference_words": 154661,
+    "substitutions": 3189,
+    "deletions": 1448,
+    "insertions": 1700,
+    "wer": 0.04097348394229961,
+    "mean_clip_wer": 0.05350553159587708,
+    "ttfs_ms": {
+      "median": 78.6712669996632,
+      "p95": 120.98463100005574,
+      "p99": 190.93272810009657
+    },
+    "ttft_ms": {
+      "median": 1029.1347550000864,
+      "p95": 2314.1056990000034,
+      "p99": 4226.647375970189
+    },
+    "final_before_endpoint": 0
+  },
+  "mai_mai-transcribe-2-streaming": {
+    "attempted": 9211,
+    "successful": 9211,
+    "failed": 0,
+    "scored": 9205,
+    "reference_words": 154661,
+    "substitutions": 2718,
+    "deletions": 2641,
+    "insertions": 1018,
+    "wer": 0.04123211410762894,
+    "mean_clip_wer": 0.05349522497837951,
+    "ttfs_ms": {
+      "median": 63.3053699998527,
+      "p95": 208.07894199970178,
+      "p99": 757.8804732985064
+    },
+    "ttft_ms": {
+      "median": 905.8989219993236,
+      "p95": 2136.0984993996685,
+      "p99": 3916.0119548798684
+    },
+    "final_before_endpoint": 0
+  }
+}

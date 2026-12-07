@@ -1,0 +1,77 @@
+{
+  "aircaps_client": {
+    "region": "us-east-1",
+    "availability_zone": "us-east-1-atl-2a",
+    "instance_type": "c7i.4xlarge",
+    "endpoint": "Public API endpoint discovery; rt1.aircaps.ai",
+    "maximum_total_streams": 8,
+    "scope": "Historical ASR and native turn-detection tracks only; official Pipecat has its own client below."
+  },
+  "external_models": {
+    "collection": "Archived November 19, 2026 recordings; not rerun",
+    "official_pipecat": "Pinned upstream published aggregate rows, not same-client reruns"
+  },
+  "tracks": {
+    "historical/asr": {
+      "clips": 9211,
+      "first_completion_utc": "2026-12-06T00:44:48.621065+00:00",
+      "last_completion_utc": "2026-12-06T03:14:38.906891+00:00",
+      "concurrency": 7,
+      "configuration": null,
+      "prepared_inputs": "unchanged SHA-256 hashes; all files verified before replay"
+    },
+    "turns/livekit": {
+      "clips": 2288,
+      "first_completion_utc": "2026-12-06T03:15:54.585879+00:00",
+      "last_completion_utc": "2026-12-06T04:09:01.184974+00:00",
+      "concurrency": 7,
+      "configuration": {
+        "min_turn_silence_ms": 200,
+        "end_of_turn_threshold": 0.65,
+        "max_turn_silence_ms": 3000,
+        "vad_threshold": 0.65
+      },
+      "prepared_inputs": "unchanged SHA-256 hashes; all files verified before replay"
+    },
+    "turns/smart_turn": {
+      "clips": 5367,
+      "first_completion_utc": "2026-12-06T04:09:30.452406+00:00",
+      "last_completion_utc": "2026-12-06T06:23:56.702790+00:00",
+      "concurrency": 8,
+      "configuration": {
+        "min_turn_silence_ms": 80,
+        "end_of_turn_threshold": 0.65,
+        "max_turn_silence_ms": 1800,
+        "vad_threshold": 0.3
+      },
+      "prepared_inputs": "unchanged SHA-256 hashes; all files verified before replay"
+    },
+    "official/pipecat": {
+      "clips": 1000,
+      "concurrency": 1,
+      "client": {
+        "canonical": true,
+        "api": "public production API",
+        "client_location": "AWS Oregon us-west-2a",
+        "instance_type": "c7i.4xlarge",
+        "maximum_concurrent_sessions": 1,
+        "collection_started_utc": "2026-12-07T06:24:14.518019+00:00",
+        "collection_completed_utc": "2026-12-07T10:19:24.687863",
+        "pipecat_version": "1.17.0",
+        "upstream_commit": "78f180beb3d542f7d345e433b7960016f5dfc328",
+        "input_revision": "847083fbabb4fbcfae7fe71f24961acdb03de4e3",
+        "input_manifest": "results/pipecat_stt/input_manifest.json",
+        "installed_versions": "results/pipecat_stt/dependency_versions.txt",
+        "latency_measurements": 1000,
+        "startup_silence_wrapper": "benchmarks/pipecat_stt/src/stt_benchmark/aircaps.py",
+        "latency_evidence": "provenance/pipecat-client-network.json"
+      },
+      "judge": [
+        "claude-sonnet-5-5",
+        "claude-sonnet-5-5 effort=medium repeats=1 rev=d739a9b1"
+      ],
+      "dataset_revision": "847083fbabb4fbcfae7fe71f24961acdb03de4e3"
+    }
+  },
+  "official_pipecat_run": "Canonical one-stream Oregon public-API replay; earlier Pipecat experiments archived privately."
+}

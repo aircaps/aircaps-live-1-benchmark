@@ -1,0 +1,4 @@
+.env
+.venv/
+stt_benchmark_data/
+__pycache__/

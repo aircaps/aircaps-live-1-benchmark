@@ -1,0 +1,98 @@
+{
+  "track": "turns/livekit",
+  "clips": 2288,
+  "results": [
+    {
+      "model": "AirCaps AI Live-1",
+      "model_key": "aircaps_aircaps-live-1",
+      "clips": 2288,
+      "metrics": {
+        "all_hold_spans": 2305,
+        "all_false_cutoffs": 294,
+        "all_fpr": 0.12754880694143167,
+        "hold_spans": 2158,
+        "false_cutoffs": 291,
+        "fpr": 0.13484708063021317,
+        "eot_spans": 1744,
+        "eot_detected": 1713,
+        "recall": 0.9822247706422018,
+        "median_ms": 276.06852700009733,
+        "p95_ms": 1439.103780000814,
+        "delay_5": 1.2490825688073397,
+        "delay_10": 0.7587155963302751,
+        "cutoff_600": 0.14040778498609824,
+        "cutoff_1000": 0.06255792400370713
+      },
+      "cohorts": null
+    },
+    {
+      "model": "AssemblyAI Universal-3.5 Pro",
+      "model_key": "assemblyai_universal-3-5-pro",
+      "clips": 2288,
+      "metrics": {
+        "all_hold_spans": 2305,
+        "all_false_cutoffs": 712,
+        "all_fpr": 0.3088937093275488,
+        "hold_spans": 2158,
+        "false_cutoffs": 710,
+        "fpr": 0.3290083410565338,
+        "eot_spans": 1744,
+        "eot_detected": 1704,
+        "recall": 0.9770642201834863,
+        "median_ms": 341.6022180000119,
+        "p95_ms": 1447.7314704985415,
+        "delay_5": 2.0,
+        "delay_10": 1.0218463302752296,
+        "cutoff_600": 0.2534754402224282,
+        "cutoff_1000": 0.10379981464318813
+      },
+      "cohorts": null
+    },
+    {
+      "model": "AssemblyAI Universal-3.6 Pro",
+      "model_key": "assemblyai_universal-3-6-pro",
+      "clips": 2288,
+      "metrics": {
+        "all_hold_spans": 2305,
+        "all_false_cutoffs": 466,
+        "all_fpr": 0.20216919739696312,
+        "hold_spans": 2158,
+        "false_cutoffs": 464,
+        "fpr": 0.21501390176088972,
+        "eot_spans": 1744,
+        "eot_detected": 1696,
+        "recall": 0.9724770642201835,
+        "median_ms": 389.876003999173,
+        "p95_ms": 1486.7116015000865,
+        "delay_5": 2.0,
+        "delay_10": 0.9539564220183487,
+        "cutoff_600": 0.20667284522706209,
+        "cutoff_1000": 0.09545875810936053
+      },
+      "cohorts": null
+    },
+    {
+      "model": "Deepgram Flux",
+      "model_key": "deepgram_flux-general-en",
+      "clips": 2288,
+      "metrics": {
+        "all_hold_spans": 2305,
+        "all_false_cutoffs": 307,
+        "all_fpr": 0.13318872017353578,
+        "hold_spans": 2158,
+        "false_cutoffs": 305,
+        "fpr": 0.14133456904541242,
+        "eot_spans": 1744,
+        "eot_detected": 1647,
+        "recall": 0.9443807339449541,
+        "median_ms": 383.2244929998689,
+        "p95_ms": 922.6309307999722,
+        "delay_5": 1.379185779816514,
+        "delay_10": 0.7425458715596329,
+        "cutoff_600": 0.1195551436515292,
+        "cutoff_1000": 0.07228915662650602
+      },
+      "cohorts": null
+    }
+  ]
+}

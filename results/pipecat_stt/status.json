@@ -1,0 +1,38 @@
+{
+  "input_reference_matches_canonical": true,
+  "judge_identifiers": [
+    "claude-sonnet-5-5",
+    "claude-sonnet-5-5 effort=medium repeats=1 rev=d739a9b1"
+  ],
+  "judge_matches_upstream": true,
+  "external_rows_source": "Pinned upstream README aggregates only",
+  "status": "results_imported",
+  "samples": 1000,
+  "services": [
+    "aircaps"
+  ],
+  "table_counts": {
+    "samples": 1000,
+    "results": 1000,
+    "runs": 1,
+    "ground_truth": 1000,
+    "wer_metrics": 1000,
+    "semantic_wer_traces": 1000
+  },
+  "dataset": "pipecat-ai/smart-turn-data-v3.1-train",
+  "dataset_revision": "847083fbabb4fbcfae7fe71f24961acdb03de4e3",
+  "upstream_commit": "78f180beb3d542f7d345e433b7960016f5dfc328",
+  "aircaps_integration_package": "pipecat-aircaps==0.1.1",
+  "integration_source": "benchmarks/pipecat_stt/src/stt_benchmark/aircaps.py",
+  "source_database_sha256": "6e07652baf63404da73ede13a834b1d920dd6ae447c4afb7d482a79b9c5ded58",
+  "public_database_sha256": "a0fbf99e8dd6fdbb2607d637b11ee8b2f73f873b682014438d9bea9bd20fb979",
+  "note": "Canonical one-stream Oregon public-API replay using the pinned official eval harness; previous Pipecat replays are not pooled into these results.",
+  "canonical": true,
+  "benchmark_concurrency": 1,
+  "client_region": "us-west-2",
+  "client_zone": "us-west-2a",
+  "pipecat_version": "1.17.0",
+  "input_manifest": "results/pipecat_stt/input_manifest.json",
+  "prepared_audio_hashes_recorded": 1000,
+  "latency_scored": 1000
+}

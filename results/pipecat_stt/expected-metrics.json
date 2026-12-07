@@ -1,0 +1,15 @@
+{
+  "mean_wer": 0.003998718046012425,
+  "wer": 0.0030791294077948373,
+  "ttfs": 208.75287055969238,
+  "ttfs_p95": 213.94848823547363,
+  "ttfs_p99": 222.5198745727539,
+  "transcript_rate": 1.0,
+  "perfect_rate": 0.942,
+  "failed": 0,
+  "samples": 1000,
+  "semantic_scored": 1000,
+  "reference_words": 23708,
+  "total_errors": 73,
+  "latency_scored": 1000
+}

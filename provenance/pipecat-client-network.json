@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-07T07:05:40Z",
+  "endpoint_host": "rt4.aircaps.ai",
+  "lookup_seconds": 0.20302096099976552,
+  "tcp_connect_ms": [
+    2.508970000235422,
+    11.237684000207082,
+    2.748391000295669
+  ],
+  "note": "One route lookup sampled during the canonical replay; no WebSocket/audio session opened. It does not establish every session route."
+}

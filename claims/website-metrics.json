@@ -1,0 +1,945 @@
+{
+  "historical": [
+    {
+      "model": "AirCaps AI Live-1",
+      "model_key": "aircaps_aircaps-live-1",
+      "wer": 0.03410038729867258,
+      "ttfs": 9.135061999586469,
+      "ttfs_p95": 25.771393500235718,
+      "ttfs_p99": 41.32740639997792,
+      "failed": 0,
+      "scored": 9205,
+      "words": 154661
+    },
+    {
+      "model": "ElevenLabs Scribe v3 Live",
+      "model_key": "elevenlabs_scribe_v3_live",
+      "wer": 0.04097348394229961,
+      "ttfs": 78.6712669996632,
+      "ttfs_p95": 120.98463100005574,
+      "ttfs_p99": 190.93272810009657,
+      "failed": 0,
+      "scored": 9205,
+      "words": 154661
+    },
+    {
+      "model": "MAI Transcribe 2 Streaming",
+      "model_key": "mai_mai-transcribe-2-streaming",
+      "wer": 0.04123211410762894,
+      "ttfs": 63.3053699998527,
+      "ttfs_p95": 208.07894199970178,
+      "ttfs_p99": 757.8804732985064,
+      "failed": 0,
+      "scored": 9205,
+      "words": 154661
+    },
+    {
+      "model": "AssemblyAI Universal-3.6 Pro",
+      "model_key": "assemblyai_universal-3-6-pro",
+      "wer": 0.04306353148119406,
+      "ttfs": 99.40639299838949,
+      "ttfs_p95": 211.3677822499994,
+      "ttfs_p99": 318.13969583838116,
+      "failed": 3,
+      "scored": 9204,
+      "words": 154632
+    },
+    {
+      "model": "AssemblyAI Universal-3.5 Pro",
+      "model_key": "assemblyai_universal-3-5-pro",
+      "wer": 0.04424051942676807,
+      "ttfs": 89.05373999914445,
+      "ttfs_p95": 155.1063710001472,
+      "ttfs_p99": 209.69132928050385,
+      "failed": 2,
+      "scored": 9204,
+      "words": 154632
+    },
+    {
+      "model": "ElevenLabs Scribe v2 Realtime",
+      "model_key": "elevenlabs_scribe_v2_realtime",
+      "wer": 0.044768881618507575,
+      "ttfs": 100.56054999995467,
+      "ttfs_p95": 146.33649650022562,
+      "ttfs_p99": 186.40626009994307,
+      "failed": 0,
+      "scored": 9205,
+      "words": 154661
+    },
+    {
+      "model": "Deepgram Nova 3",
+      "model_key": "deepgram_nova-3",
+      "wer": 0.06280186989609533,
+      "ttfs": 78.44066400002703,
+      "ttfs_p95": 127.70304349982098,
+      "ttfs_p99": 149.55384329985006,
+      "failed": 0,
+      "scored": 9205,
+      "words": 154661
+    },
+    {
+      "model": "Deepgram Flux",
+      "model_key": "deepgram_flux-general-en",
+      "wer": 0.07477991617705168,
+      "ttfs": 98.15796600014437,
+      "ttfs_p95": 167.740350999793,
+      "ttfs_p99": 192.84657800003515,
+      "failed": 130,
+      "scored": 9077,
+      "words": 154373
+    }
+  ],
+  "dataset_cards": {
+    "pipecat": [
+      {
+        "model": "AirCaps AI Live-1",
+        "model_key": "aircaps_aircaps-live-1",
+        "wer": 0.014409707592483357
+      },
+      {
+        "model": "AssemblyAI Universal-3.6 Pro",
+        "model_key": "assemblyai_universal-3-6-pro",
+        "wer": 0.016600657284907727
+      },
+      {
+        "model": "ElevenLabs Scribe v3 Live",
+        "model_key": "elevenlabs_scribe_v3_live",
+        "wer": 0.017021993764220106
+      },
+      {
+        "model": "MAI Transcribe 2 Streaming",
+        "model_key": "mai_mai-transcribe-2-streaming",
+        "wer": 0.01820173590629477
+      },
+      {
+        "model": "ElevenLabs Scribe v2 Realtime",
+        "model_key": "elevenlabs_scribe_v2_realtime",
+        "wer": 0.018496671441813432
+      },
+      {
+        "model": "AssemblyAI Universal-3.5 Pro",
+        "model_key": "assemblyai_universal-3-5-pro",
+        "wer": 0.01870733968146962
+      },
+      {
+        "model": "Deepgram Nova 3",
+        "model_key": "deepgram_nova-3",
+        "wer": 0.03240077525912193
+      },
+      {
+        "model": "Deepgram Flux",
+        "model_key": "deepgram_flux-general-en",
+        "wer": 0.035478026376774954
+      }
+    ],
+    "stt-v3": [
+      {
+        "model": "AirCaps AI Live-1",
+        "model_key": "aircaps_aircaps-live-1",
+        "wer": 0.010403886735044414
+      },
+      {
+        "model": "AssemblyAI Universal-3.6 Pro",
+        "model_key": "assemblyai_universal-3-6-pro",
+        "wer": 0.012759483731658243
+      },
+      {
+        "model": "ElevenLabs Scribe v3 Live",
+        "model_key": "elevenlabs_scribe_v3_live",
+        "wer": 0.013201158168523335
+      },
+      {
+        "model": "MAI Transcribe 2 Streaming",
+        "model_key": "mai_mai-transcribe-2-streaming",
+        "wer": 0.013888207292535702
+      },
+      {
+        "model": "ElevenLabs Scribe v2 Realtime",
+        "model_key": "elevenlabs_scribe_v2_realtime",
+        "wer": 0.014084507042253521
+      },
+      {
+        "model": "AssemblyAI Universal-3.5 Pro",
+        "model_key": "assemblyai_universal-3-5-pro",
+        "wer": 0.014378956666830249
+      },
+      {
+        "model": "Deepgram Nova 3",
+        "model_key": "deepgram_nova-3",
+        "wer": 0.026451391274476124
+      },
+      {
+        "model": "Deepgram Flux",
+        "model_key": "deepgram_flux-general-en",
+        "wer": 0.03072091083083869
+      }
+    ],
+    "livekit-general": [
+      {
+        "model": "AirCaps AI Live-1",
+        "model_key": "aircaps_aircaps-live-1",
+        "wer": 0.07060878243512975
+      },
+      {
+        "model": "MAI Transcribe 2 Streaming",
+        "model_key": "mai_mai-transcribe-2-streaming",
+        "wer": 0.07597305389221556
+      },
+      {
+        "model": "Deepgram Nova 3",
+        "model_key": "deepgram_nova-3",
+        "wer": 0.08083832335329341
+      },
+      {
+        "model": "Deepgram Flux",
+        "model_key": "deepgram_flux-general-en",
+        "wer": 0.08204295704295704
+      },
+      {
+        "model": "AssemblyAI Universal-3.6 Pro",
+        "model_key": "assemblyai_universal-3-6-pro",
+        "wer": 0.08358283433133733
+      },
+      {
+        "model": "AssemblyAI Universal-3.5 Pro",
+        "model_key": "assemblyai_universal-3-5-pro",
+        "wer": 0.08570359281437126
+      },
+      {
+        "model": "ElevenLabs Scribe v2 Realtime",
+        "model_key": "elevenlabs_scribe_v2_realtime",
+        "wer": 0.08857285429141716
+      },
+      {
+        "model": "ElevenLabs Scribe v3 Live",
+        "model_key": "elevenlabs_scribe_v3_live",
+        "wer": 0.09019461077844311
+      }
+    ],
+    "livekit-accented": [
+      {
+        "model": "AirCaps AI Live-1",
+        "model_key": "aircaps_aircaps-live-1",
+        "wer": 0.05453054530545305
+      },
+      {
+        "model": "ElevenLabs Scribe v3 Live",
+        "model_key": "elevenlabs_scribe_v3_live",
+        "wer": 0.05852808528085281
+      },
+      {
+        "model": "ElevenLabs Scribe v2 Realtime",
+        "model_key": "elevenlabs_scribe_v2_realtime",
+        "wer": 0.06109061090610906
+      },
+      {
+        "model": "Deepgram Nova 3",
+        "model_key": "deepgram_nova-3",
+        "wer": 0.06939319393193932
+      },
+      {
+        "model": "MAI Transcribe 2 Streaming",
+        "model_key": "mai_mai-transcribe-2-streaming",
+        "wer": 0.07902829028290283
+      },
+      {
+        "model": "AssemblyAI Universal-3.6 Pro",
+        "model_key": "assemblyai_universal-3-6-pro",
+        "wer": 0.08148831488314884
+      },
+      {
+        "model": "AssemblyAI Universal-3.5 Pro",
+        "model_key": "assemblyai_universal-3-5-pro",
+        "wer": 0.08487084870848709
+      },
+      {
+        "model": "Deepgram Flux",
+        "model_key": "deepgram_flux-general-en",
+        "wer": 0.08994436431073563
+      }
+    ]
+  },
+  "smart_turn_600": [
+    {
+      "model": "AirCaps AI Live-1",
+      "tp": 1796,
+      "fp": 60,
+      "tn": 2658,
+      "fn": 853,
+      "accuracy": 0.829886342463201,
+      "recall": 0.6779916949792375,
+      "fpr": 0.02207505518763797,
+      "precision": 0.9676724137931034,
+      "f1": 0.7973362930077691,
+      "median_ms": 185.8122484990601,
+      "p95_ms": 525.3947057497138,
+      "official_fpr": 0.011179429849077696,
+      "official_fnr": 0.15893422768772125,
+      "pipecat_formula": {
+        "sample_count": 5367,
+        "accuracy": 82.9886342463201,
+        "precision": 0.9676724137931034,
+        "recall": 0.6779916949792375,
+        "f1": 0.7973362930077691,
+        "false_positive_rate": 1.1179429849077696,
+        "false_negative_rate": 15.893422768772126
+      }
+    },
+    {
+      "model": "AssemblyAI Universal-3.5 Pro",
+      "tp": 1746,
+      "fp": 678,
+      "tn": 2040,
+      "fn": 903,
+      "accuracy": 0.7054220234768027,
+      "recall": 0.6591166477916195,
+      "fpr": 0.24944812362030905,
+      "precision": 0.7202970297029703,
+      "f1": 0.6883500887049083,
+      "median_ms": 318.7022169971898,
+      "p95_ms": 555.8208979979464,
+      "official_fpr": 0.12632755729457798,
+      "official_fnr": 0.16825041922861933,
+      "pipecat_formula": {
+        "sample_count": 5367,
+        "accuracy": 70.54220234768027,
+        "precision": 0.7202970297029703,
+        "recall": 0.6591166477916195,
+        "f1": 0.6883500887049083,
+        "false_positive_rate": 12.632755729457799,
+        "false_negative_rate": 16.82504192286193
+      }
+    },
+    {
+      "model": "AssemblyAI Universal-3.6 Pro",
+      "tp": 1720,
+      "fp": 579,
+      "tn": 2139,
+      "fn": 929,
+      "accuracy": 0.7190236631265139,
+      "recall": 0.6493016232540582,
+      "fpr": 0.2130242825607064,
+      "precision": 0.7481513701609396,
+      "f1": 0.6952303961196443,
+      "median_ms": 337.0000945010547,
+      "p95_ms": 557.5798161985584,
+      "official_fpr": 0.10788149804359978,
+      "official_fnr": 0.17309483882988635,
+      "pipecat_formula": {
+        "sample_count": 5367,
+        "accuracy": 71.9023663126514,
+        "precision": 0.7481513701609396,
+        "recall": 0.6493016232540582,
+        "f1": 0.6952303961196443,
+        "false_positive_rate": 10.788149804359978,
+        "false_negative_rate": 17.309483882988637
+      }
+    },
+    {
+      "model": "Deepgram Flux",
+      "tp": 1390,
+      "fp": 783,
+      "tn": 1935,
+      "fn": 1259,
+      "accuracy": 0.6195267374697224,
+      "recall": 0.5247263118157796,
+      "fpr": 0.28807947019867547,
+      "precision": 0.6396686608375518,
+      "f1": 0.5765242637909581,
+      "median_ms": 214.4781979999333,
+      "p95_ms": 553.4737739999091,
+      "official_fpr": 0.14589155953046395,
+      "official_fnr": 0.23458170299981368,
+      "pipecat_formula": {
+        "sample_count": 5367,
+        "accuracy": 61.952673746972245,
+        "precision": 0.6396686608375518,
+        "recall": 0.5247263118157796,
+        "f1": 0.5765242637909581,
+        "false_positive_rate": 14.589155953046395,
+        "false_negative_rate": 23.45817029998137
+      }
+    }
+  ],
+  "smart_turn_1000": [
+    {
+      "model": "AirCaps AI Live-1",
+      "tp": 2106,
+      "fp": 96,
+      "tn": 2622,
+      "fn": 543,
+      "accuracy": 0.8809390721073225,
+      "recall": 0.7950169875424689,
+      "fpr": 0.03532008830022075,
+      "precision": 0.9564032697547684,
+      "f1": 0.8682745825602969,
+      "median_ms": 221.13476149977984,
+      "p95_ms": 849.9096547495908,
+      "official_fpr": 0.017887087758524316,
+      "official_fnr": 0.10117384013415316,
+      "pipecat_formula": {
+        "sample_count": 5367,
+        "accuracy": 88.09390721073225,
+        "precision": 0.9564032697547684,
+        "recall": 0.7950169875424689,
+        "f1": 0.8682745825602969,
+        "false_positive_rate": 1.7887087758524316,
+        "false_negative_rate": 10.117384013415316
+      }
+    },
+    {
+      "model": "AssemblyAI Universal-3.5 Pro",
+      "tp": 1987,
+      "fp": 870,
+      "tn": 1848,
+      "fn": 662,
+      "accuracy": 0.7145518911868828,
+      "recall": 0.7500943752359381,
+      "fpr": 0.3200883002207506,
+      "precision": 0.6954847742387119,
+      "f1": 0.721758082092263,
+      "median_ms": 339.811968000431,
+      "p95_ms": 756.1916715009281,
+      "official_fpr": 0.1621017328116266,
+      "official_fnr": 0.12334637600149059,
+      "pipecat_formula": {
+        "sample_count": 5367,
+        "accuracy": 71.45518911868828,
+        "precision": 0.6954847742387119,
+        "recall": 0.7500943752359381,
+        "f1": 0.721758082092263,
+        "false_positive_rate": 16.21017328116266,
+        "false_negative_rate": 12.33463760014906
+      }
+    },
+    {
+      "model": "AssemblyAI Universal-3.6 Pro",
+      "tp": 2006,
+      "fp": 794,
+      "tn": 1924,
+      "fn": 643,
+      "accuracy": 0.7322526551145891,
+      "recall": 0.757266893167233,
+      "fpr": 0.29212656364974243,
+      "precision": 0.7164285714285714,
+      "f1": 0.7362818865846944,
+      "median_ms": 375.679917498347,
+      "p95_ms": 778.8321727498991,
+      "official_fpr": 0.14794112166946152,
+      "official_fnr": 0.11980622321594932,
+      "pipecat_formula": {
+        "sample_count": 5367,
+        "accuracy": 73.22526551145891,
+        "precision": 0.7164285714285714,
+        "recall": 0.757266893167233,
+        "f1": 0.7362818865846944,
+        "false_positive_rate": 14.794112166946153,
+        "false_negative_rate": 11.980622321594932
+      }
+    },
+    {
+      "model": "Deepgram Flux",
+      "tp": 1937,
+      "fp": 1470,
+      "tn": 1248,
+      "fn": 712,
+      "accuracy": 0.5934414011552077,
+      "recall": 0.7312193280483201,
+      "fpr": 0.5408388520971302,
+      "precision": 0.5685353683592603,
+      "f1": 0.6396961690885072,
+      "median_ms": 316.26633299987714,
+      "p95_ms": 933.7921826002066,
+      "official_fpr": 0.2738960313024036,
+      "official_fnr": 0.13266256754238867,
+      "pipecat_formula": {
+        "sample_count": 5367,
+        "accuracy": 59.34414011552077,
+        "precision": 0.5685353683592603,
+        "recall": 0.7312193280483201,
+        "f1": 0.6396961690885072,
+        "false_positive_rate": 27.38960313024036,
+        "false_negative_rate": 13.266256754238867
+      }
+    }
+  ],
+  "livekit_native": [
+    {
+      "model": "AirCaps AI Live-1",
+      "all_hold_spans": 2305,
+      "all_false_cutoffs": 294,
+      "all_fpr": 0.12754880694143167,
+      "hold_spans": 2158,
+      "false_cutoffs": 291,
+      "fpr": 0.13484708063021317,
+      "eot_spans": 1744,
+      "eot_detected": 1713,
+      "recall": 0.9822247706422018,
+      "median_ms": 276.06852700009733,
+      "p95_ms": 1439.103780000814,
+      "delay_5": 1.2490825688073397,
+      "delay_10": 0.7587155963302751,
+      "cutoff_600": 0.14040778498609824,
+      "cutoff_1000": 0.06255792400370713
+    },
+    {
+      "model": "AssemblyAI Universal-3.5 Pro",
+      "all_hold_spans": 2305,
+      "all_false_cutoffs": 712,
+      "all_fpr": 0.3088937093275488,
+      "hold_spans": 2158,
+      "false_cutoffs": 710,
+      "fpr": 0.3290083410565338,
+      "eot_spans": 1744,
+      "eot_detected": 1704,
+      "recall": 0.9770642201834863,
+      "median_ms": 341.6022180000119,
+      "p95_ms": 1447.7314704985415,
+      "delay_5": 2.0,
+      "delay_10": 1.0218463302752296,
+      "cutoff_600": 0.2534754402224282,
+      "cutoff_1000": 0.10379981464318813
+    },
+    {
+      "model": "AssemblyAI Universal-3.6 Pro",
+      "all_hold_spans": 2305,
+      "all_false_cutoffs": 466,
+      "all_fpr": 0.20216919739696312,
+      "hold_spans": 2158,
+      "false_cutoffs": 464,
+      "fpr": 0.21501390176088972,
+      "eot_spans": 1744,
+      "eot_detected": 1696,
+      "recall": 0.9724770642201835,
+      "median_ms": 389.876003999173,
+      "p95_ms": 1486.7116015000865,
+      "delay_5": 2.0,
+      "delay_10": 0.9539564220183487,
+      "cutoff_600": 0.20667284522706209,
+      "cutoff_1000": 0.09545875810936053
+    },
+    {
+      "model": "Deepgram Flux",
+      "all_hold_spans": 2305,
+      "all_false_cutoffs": 307,
+      "all_fpr": 0.13318872017353578,
+      "hold_spans": 2158,
+      "false_cutoffs": 305,
+      "fpr": 0.14133456904541242,
+      "eot_spans": 1744,
+      "eot_detected": 1647,
+      "recall": 0.9443807339449541,
+      "median_ms": 383.2244929998689,
+      "p95_ms": 922.6309307999722,
+      "delay_5": 1.379185779816514,
+      "delay_10": 0.7425458715596329,
+      "cutoff_600": 0.1195551436515292,
+      "cutoff_1000": 0.07228915662650602
+    }
+  ],
+  "pipecat": [
+    {
+      "model": "AirCaps AI Live-1",
+      "origin": "Our raw rerun",
+      "raw_per_clip_available": true,
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "judge": [
+        "claude-sonnet-5-5",
+        "claude-sonnet-5-5 effort=medium repeats=1 rev=d739a9b1"
+      ],
+      "mean_wer": 0.003998718046012425,
+      "wer": 0.0030791294077948373,
+      "ttfs": 208.75287055969238,
+      "ttfs_p95": 213.94848823547363,
+      "ttfs_p99": 222.5198745727539,
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.942,
+      "failed": 0,
+      "samples": 1000,
+      "semantic_scored": 1000,
+      "reference_words": 23708,
+      "total_errors": 73,
+      "latency_scored": 1000
+    },
+    {
+      "vendor": "AssemblyAI",
+      "model_name": "universal-3-5-pro",
+      "model": "AssemblyAI — universal-3-5-pro",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.895,
+      "mean_wer": 0.0079,
+      "wer": 0.0066,
+      "ttfs": 362.0,
+      "ttfs_p95": 547.0,
+      "ttfs_p99": 661.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| AssemblyAI | universal-3-5-pro | 100.0% | 89.5% | 0.79% | 0.66% | 362ms | 547ms | 661ms |"
+    },
+    {
+      "vendor": "AssemblyAI",
+      "model_name": "universal-3-6-pro",
+      "model": "AssemblyAI — universal-3-6-pro",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.905,
+      "mean_wer": 0.0074,
+      "wer": 0.0062,
+      "ttfs": 308.0,
+      "ttfs_p95": 399.0,
+      "ttfs_p99": 440.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| AssemblyAI | universal-3-6-pro | 100.0% | 90.5% | 0.74% | 0.62% | 308ms | 399ms | 440ms |"
+    },
+    {
+      "vendor": "AWS",
+      "model_name": "N/A",
+      "model": "AWS — N/A",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.799,
+      "mean_wer": 0.0126,
+      "wer": 0.0132,
+      "ttfs": 736.0,
+      "ttfs_p95": 1062.0,
+      "ttfs_p99": 1392.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| AWS | N/A | 100.0% | 79.9% | 1.26% | 1.32% | 736ms | 1062ms | 1392ms |"
+    },
+    {
+      "vendor": "Azure",
+      "model_name": "N/A",
+      "model": "Azure — N/A",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.83,
+      "mean_wer": 0.0105,
+      "wer": 0.0103,
+      "ttfs": 945.0,
+      "ttfs_p95": 1134.0,
+      "ttfs_p99": 1650.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Azure | N/A | 100.0% | 83.0% | 1.05% | 1.03% | 945ms | 1134ms | 1650ms |"
+    },
+    {
+      "vendor": "Cartesia",
+      "model_name": "ink-2",
+      "model": "Cartesia — ink-2",
+      "transcript_rate": 0.9990000000000001,
+      "perfect_rate": 0.8809999999999999,
+      "mean_wer": 0.0074,
+      "wer": 0.0072,
+      "ttfs": 264.0,
+      "ttfs_p95": 285.0,
+      "ttfs_p99": 298.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Cartesia | ink-2 | 99.9% | 88.1% | 0.74% | 0.72% | 264ms | 285ms | 298ms |"
+    },
+    {
+      "vendor": "Deepgram",
+      "model_name": "nova-3-general",
+      "model": "Deepgram — nova-3-general",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.792,
+      "mean_wer": 0.013500000000000002,
+      "wer": 0.013500000000000002,
+      "ttfs": 289.0,
+      "ttfs_p95": 371.0,
+      "ttfs_p99": 420.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Deepgram | nova-3-general | 100.0% | 79.2% | 1.35% | 1.35% | 289ms | 371ms | 420ms |"
+    },
+    {
+      "vendor": "ElevenLabs",
+      "model_name": "scribe_v2_realtime",
+      "model": "ElevenLabs — scribe_v2_realtime",
+      "transcript_rate": 0.9990000000000001,
+      "perfect_rate": 0.862,
+      "mean_wer": 0.012,
+      "wer": 0.0131,
+      "ttfs": 275.0,
+      "ttfs_p95": 292.0,
+      "ttfs_p99": 307.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| ElevenLabs | scribe_v2_realtime | 99.9% | 86.2% | 1.20% | 1.31% | 275ms | 292ms | 307ms |"
+    },
+    {
+      "vendor": "Google",
+      "model_name": "gemini-3.5-transcribe-live",
+      "model": "Google — gemini-3.5-transcribe-live",
+      "transcript_rate": 0.9990000000000001,
+      "perfect_rate": 0.846,
+      "mean_wer": 0.0126,
+      "wer": 0.0128,
+      "ttfs": 461.0,
+      "ttfs_p95": 533.0,
+      "ttfs_p99": 593.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Google | gemini-3.5-transcribe-live | 99.9% | 84.6% | 1.26% | 1.28% | 461ms | 533ms | 593ms |"
+    },
+    {
+      "vendor": "Google",
+      "model_name": "latest-long",
+      "model": "Google — latest-long",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.69,
+      "mean_wer": 0.0254,
+      "wer": 0.0252,
+      "ttfs": 798.0,
+      "ttfs_p95": 946.0,
+      "ttfs_p99": 1246.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Google | latest-long | 100.0% | 69.0% | 2.54% | 2.52% | 798ms | 946ms | 1246ms |"
+    },
+    {
+      "vendor": "Gradium",
+      "model_name": "default",
+      "model": "Gradium — default",
+      "transcript_rate": 0.998,
+      "perfect_rate": 0.7170000000000001,
+      "mean_wer": 0.0215,
+      "wer": 0.0206,
+      "ttfs": 520.0,
+      "ttfs_p95": 532.0,
+      "ttfs_p99": 535.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Gradium | default | 99.8% | 71.7% | 2.15% | 2.06% | 520ms | 532ms | 535ms |"
+    },
+    {
+      "vendor": "Meta",
+      "model_name": "muse-voice-transcribe-1.0",
+      "model": "Meta — muse-voice-transcribe-1.0",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.888,
+      "mean_wer": 0.0091,
+      "wer": 0.0074,
+      "ttfs": 360.0,
+      "ttfs_p95": 1106.0,
+      "ttfs_p99": 1825.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Meta | muse-voice-transcribe-1.0 | 100.0% | 88.8% | 0.91% | 0.74% | 360ms | 1106ms | 1825ms |"
+    },
+    {
+      "vendor": "Mistral",
+      "model_name": "voxtral-mini-transcribe-realtime-2602",
+      "model": "Mistral — voxtral-mini-transcribe-realtime-2602",
+      "transcript_rate": 0.9990000000000001,
+      "perfect_rate": 0.7609999999999999,
+      "mean_wer": 0.0265,
+      "wer": 0.0297,
+      "ttfs": 616.0,
+      "ttfs_p95": 783.0,
+      "ttfs_p99": 938.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Mistral | voxtral-mini-transcribe-realtime-2602 | 99.9% | 76.1% | 2.65% | 2.97% | 616ms | 783ms | 938ms |"
+    },
+    {
+      "vendor": "OpenAI",
+      "model_name": "gpt-4o-transcribe",
+      "model": "OpenAI — gpt-4o-transcribe",
+      "transcript_rate": 0.9990000000000001,
+      "perfect_rate": 0.8240000000000001,
+      "mean_wer": 0.021099999999999997,
+      "wer": 0.020499999999999997,
+      "ttfs": 782.0,
+      "ttfs_p95": 1058.0,
+      "ttfs_p99": 1298.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| OpenAI | gpt-4o-transcribe | 99.9% | 82.4% | 2.11% | 2.05% | 782ms | 1058ms | 1298ms |"
+    },
+    {
+      "vendor": "OpenAI",
+      "model_name": "gpt-realtime-whisper",
+      "model": "OpenAI — gpt-realtime-whisper",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.815,
+      "mean_wer": 0.014199999999999999,
+      "wer": 0.0151,
+      "ttfs": 759.0,
+      "ttfs_p95": 934.0,
+      "ttfs_p99": 1097.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| OpenAI | gpt-realtime-whisper | 100.0% | 81.5% | 1.42% | 1.51% | 759ms | 934ms | 1097ms |"
+    },
+    {
+      "vendor": "Rime",
+      "model_name": "N/A",
+      "model": "Rime — N/A",
+      "transcript_rate": 0.9990000000000001,
+      "perfect_rate": 0.851,
+      "mean_wer": 0.0109,
+      "wer": 0.011000000000000001,
+      "ttfs": 257.0,
+      "ttfs_p95": 294.0,
+      "ttfs_p99": 333.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Rime | N/A | 99.9% | 85.1% | 1.09% | 1.10% | 257ms | 294ms | 333ms |"
+    },
+    {
+      "vendor": "Smallest AI",
+      "model_name": "pulse",
+      "model": "Smallest AI — pulse",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.79,
+      "mean_wer": 0.0143,
+      "wer": 0.0132,
+      "ttfs": 252.0,
+      "ttfs_p95": 732.0,
+      "ttfs_p99": 1090.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Smallest AI | pulse | 100.0% | 79.0% | 1.43% | 1.32% | 252ms | 732ms | 1090ms |"
+    },
+    {
+      "vendor": "Speechmatics",
+      "model_name": "linden-1",
+      "model": "Speechmatics — linden-1",
+      "transcript_rate": 0.9990000000000001,
+      "perfect_rate": 0.8540000000000001,
+      "mean_wer": 0.009899999999999999,
+      "wer": 0.0084,
+      "ttfs": 345.0,
+      "ttfs_p95": 386.0,
+      "ttfs_p99": 404.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Speechmatics | linden-1 | 99.9% | 85.4% | 0.99% | 0.84% | 345ms | 386ms | 404ms |"
+    },
+    {
+      "vendor": "xAI",
+      "model_name": "grok-voice-transcribe-2.0",
+      "model": "xAI — grok-voice-transcribe-2.0",
+      "transcript_rate": 0.998,
+      "perfect_rate": 0.907,
+      "mean_wer": 0.0083,
+      "wer": 0.0058,
+      "ttfs": 1126.0,
+      "ttfs_p95": 1608.0,
+      "ttfs_p99": 1948.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| xAI | grok-voice-transcribe-2.0 | 99.8% | 90.7% | 0.83% | 0.58% | 1126ms | 1608ms | 1948ms |"
+    },
+    {
+      "vendor": "Zoom",
+      "model_name": "zoom-scribe-en",
+      "model": "Zoom — zoom-scribe-en",
+      "transcript_rate": 1.0,
+      "perfect_rate": 0.922,
+      "mean_wer": 0.005600000000000001,
+      "wer": 0.0048,
+      "ttfs": 305.0,
+      "ttfs_p95": 392.0,
+      "ttfs_p99": 436.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Zoom | zoom-scribe-en | 100.0% | 92.2% | 0.56% | 0.48% | 305ms | 392ms | 436ms |"
+    },
+    {
+      "vendor": "Zoom",
+      "model_name": "zoom-scribe-en-pro",
+      "model": "Zoom — zoom-scribe-en-pro",
+      "transcript_rate": 0.9990000000000001,
+      "perfect_rate": 0.934,
+      "mean_wer": 0.005699999999999999,
+      "wer": 0.0043,
+      "ttfs": 391.0,
+      "ttfs_p95": 586.0,
+      "ttfs_p99": 675.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Zoom | zoom-scribe-en-pro | 99.9% | 93.4% | 0.57% | 0.43% | 391ms | 586ms | 675ms |"
+    },
+    {
+      "vendor": "Zoom",
+      "model_name": "zoom-scribe-multilingual",
+      "model": "Zoom — zoom-scribe-multilingual",
+      "transcript_rate": 0.9990000000000001,
+      "perfect_rate": 0.889,
+      "mean_wer": 0.0078000000000000005,
+      "wer": 0.0070999999999999995,
+      "ttfs": 375.0,
+      "ttfs_p95": 553.0,
+      "ttfs_p99": 637.0,
+      "origin": "Upstream aggregate",
+      "raw_per_clip_available": false,
+      "judge": "Claude Sonnet 5.5",
+      "comparable_accuracy": true,
+      "legacy_judge": false,
+      "raw_markdown": "| Zoom | zoom-scribe-multilingual | 99.9% | 88.9% | 0.78% | 0.71% | 375ms | 553ms | 637ms |"
+    }
+  ],
+  "upstream": "https://github.com/pipecat-ai/stt-benchmark/blob/78f180beb3d542f7d345e433b7960016f5dfc328/README.md"
+}

@@ -1,0 +1,27 @@
+{
+  "model": "aircaps-live-1",
+  "service_key": "aircaps",
+  "concurrency": 1,
+  "vad_stop_secs": 0.2,
+  "native_semantic_turn_detection": false,
+  "mode_field_sent": false,
+  "sampling": "real-time official eval transport",
+  "judge": "claude-sonnet-5-5 effort=medium repeats=1 rev=d739a9b1",
+  "client": {
+    "canonical": true,
+    "api": "public production API",
+    "client_location": "AWS Oregon us-west-2a",
+    "instance_type": "c7i.4xlarge",
+    "maximum_concurrent_sessions": 1,
+    "collection_started_utc": "2026-12-07T06:24:14.518019+00:00",
+    "collection_completed_utc": "2026-12-07T10:19:24.687863",
+    "pipecat_version": "1.17.0",
+    "upstream_commit": "78f180beb3d542f7d345e433b7960016f5dfc328",
+    "input_revision": "847083fbabb4fbcfae7fe71f24961acdb03de4e3",
+    "input_manifest": "results/pipecat_stt/input_manifest.json",
+    "installed_versions": "results/pipecat_stt/dependency_versions.txt",
+    "latency_measurements": 1000,
+    "startup_silence_wrapper": "benchmarks/pipecat_stt/src/stt_benchmark/aircaps.py",
+    "latency_evidence": "provenance/pipecat-client-network.json"
+  }
+}
